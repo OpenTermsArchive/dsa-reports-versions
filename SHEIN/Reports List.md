@@ -58,8 +58,20 @@ Additional information about the data we make available to both qualified and ve
 
 In compliance with Article 42(4) of the DSA, we make the following documents available:
 
-**•DSA Risk Assessment Report:** This report outlines the potential systemic risks stemming from the SHEIN EU online marketplace and the measures taken to address them. You can download the ‘SHEIN Risk Assessment Report of 26 August 2025’ [here](https://files-c.ltwebstatic.com/ccc/2025/12/19/17661349099679709.pdf).
+**•DSA Risk Assessment Report:** This report outlines the potential systemic risks stemming from the SHEIN EU online marketplace and the measures taken to address them.
 
-**•DSA Assurance Report:** This report presents the findings of an independent audit of the SHEIN EU online marketplace, specifically regarding our compliance with DSA obligations. You can download the ‘SHEIN DSA Assurance Report - Deloitte’ [here](https://files-c.ltwebstatic.com/ccc/2025/12/19/17661349881857562057.pdf).
+2026: Download the [2026 Risk Assessment Report](https://shein.ltwebstatic.com/tinypic/2026/10/16/17921385361295337614.pdf).
 
-**•DSA Audit Implementation Report:** This is a follow up to the main Audit Report mentioned above, setting out the actions in response to the auditor’s recommendations. You can download the ‘DSA Audit Implementation Report’ [here](https://files-c.ltwebstatic.com/ccc/2025/12/19/17661350142650922214.pdf).
+2025: Download the [2025 Risk Assessment Report](https://files-c.ltwebstatic.com/ccc/2025/12/19/17661349099679709.pdf).
+
+**•DSA Assurance Report:** This report presents the findings of an independent audit of the SHEIN EU online marketplace, specifically regarding our compliance with DSA obligations.
+
+2026: Download the [2026 DSA Assurance Report](https://shein.ltwebstatic.com/tinypic/2026/10/16/17921386344233876010.pdf).
+
+2025: Download the [2025 DSA Assurance Report](https://files-c.ltwebstatic.com/ccc/2025/12/19/17661349881857562057.pdf).
+
+**•DSA Audit Implementation Report:** This is a follow up to the main Audit Report mentioned above, setting out the actions in response to the auditor’s recommendations.
+
+2026: Download the [2026 DSA Audit Implementation Report](https://shein.ltwebstatic.com/tinypic/2026/10/16/17921386712200060666.pdf).
+
+2025: Download the [2025 DSA Audit Implementation Report](https://files-c.ltwebstatic.com/ccc/2025/12/19/17661350142650922214.pdf).
