@@ -59,6 +59,8 @@ DSA Transparency Report, October 2023 (pdf, 245.92 KB)[Download](https://corpora
 
 In compliance with Article 37 of the DSA, Zalando has released its external audit reports on DSA compliance. According to the audit, Zalando is either in full or partial compliance with all relevant obligations. In fact, it is important to note that due to the nature of our business model, not all requirements are applicable to our operations.
 
+DSA Audit Report 2026 (pdf, 2.13 MB)[Download](https://corporate.zalando.com/public/media-download/3rd_DSA%20Audit_Independent%20Practitioner%E2%80%99s%20Assurance%20Report%20concerning%20the%20Digital%20Services%20Act%20%28DSA%29.pdf?VersionId=pYkjnj0rStyhfrJS9d31WPa_5NokLJV8)
+
 DSA Audit Report 2025 (pdf, 5.17 MB)[Download](https://corporate.zalando.com/public/media-download/2nd%20DSA%20Audit%20Report.pdf?VersionId=E3cjUOG6CI48ymDEiPmabpYP1mdQpytC)
 
 DSA Audit Report 2024 (pdf, 5.69 MB)[Download](https://corporate.zalando.com/public/media-download/Zalando-SE_DSA_Independent-Practitioners-Assurance-Report.pdf?VersionId=lTd2MDl9f_xmglSMzyBl5DWpw1veyHUq)
@@ -67,6 +69,8 @@ DSA Audit Report 2024 (pdf, 5.69 MB)[Download](https://corporate.zalando.com/pub
 
 In compliance with Article 37(6) of the DSA, Zalando has released its DSA Audit Implementation Reports, as a follow-up to the Audit Reports. At Zalando we are committed to continuously improving so that our customers enjoy a satisfactory shopping and inspiring shopping experience. 
 
+DSA Audit Implementation Report 2026 (pdf, 519.26 KB)[Download](https://corporate.zalando.com/public/media-download/Zalando%203rd%20DSA%20Implementation%20Report%202026.pdf?VersionId=A4euXI7NgTAeLFX9Pcp.1jrAAoKc6jRg)
+
 DSA Audit Implementation Report 2025 (pdf, 5.46 MB)[Download](https://corporate.zalando.com/public/media-download/2nd%20DSA%20Audit%20Implementation%20Report_0.pdf?VersionId=ZYVLWTJxrxNgnpnwmbJcbsDv0TcYOxpE)
 
 DSA Audit Implementation Report 2024 (pdf, 228.41 KB)[Download](https://corporate.zalando.com/public/media-download/Zalando-SE_DSA_Implementation-Report_0.pdf?VersionId=h8f9q5geMWT_59E2CQFIbSIyPfV4H5.e)
@@ -74,6 +78,8 @@ DSA Audit Implementation Report 2024 (pdf, 228.41 KB)[Download](https://corporat
 ### DSA Risk Report
 
 In compliance with Art. 34, 35, 36, 42 (4) of the DSA, Zalando has released the following DSA Risk Reports.
+
+DSA Risk Report 2026 (pdf, 630.24 KB)[Download](https://corporate.zalando.com/public/media-download/Zalando%20Risk%20Report%20Digital%20Services%20Act%202026.pdf?VersionId=7XqOH40t67UtAaYUGDlOVWzhJ518VZXj)
 
 DSA Risk Report 2025 (pdf, 659.7 KB)[Download](https://corporate.zalando.com/public/media-download/DSA%20Risk%20Report%202025.pdf?VersionId=40w3YiKk7Vnnkzyco2vq8V6hSP8h_c_G)
 
@@ -104,4 +110,4 @@ In compliance with the Gender Pay Gap Information Act 2021, as amended, Zalando 
 
 Zalando Ireland Ltd Gender Pay Gap Report 2026 (pdf, 223.29 KB)[Download](https://corporate.zalando.com/public/media-download/Zalando_Ireland_Ltd_GPG_2026.pdf?VersionId=6Kfzn_45cFN50nxWEtBsBAlO.aXOw9Vf)
 
-Zalando Ireland gender pay gap report 2025 (pdf, 115.32 KB)[Download](https://corporate.zalando.com/public/media-download/2025%20_%20Gender%20Pay%20Gap%20Report%20_%20Zalando%20Ireland%20Ltd.pdf?VersionId=DQi0fNEKbO1crURRAn2OdSlF5qggYyDa)
+Zalando Ireland Ltd Gender Pay Gap Report 2025 (pdf, 115.32 KB)[Download](https://corporate.zalando.com/public/media-download/2025%20_%20Gender%20Pay%20Gap%20Report%20_%20Zalando%20Ireland%20Ltd.pdf?VersionId=DQi0fNEKbO1crURRAn2OdSlF5qggYyDa)
