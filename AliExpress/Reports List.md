@@ -5,6 +5,8 @@ Launched in 2010, AliExpress is a business-to-consumer (B2C) e-commerce platform
 
 The Risk Assessment and Mitigation Report, available here, has been prepared in accordance with Regulation (EU) 2022/2065 (the "DSA") following Aliexpress' designation by the European Commission as a Very Large Online Platform (VLOP) on April 25, 2023. The report provides a comprehensive summary and evaluation of five key risk modules: Prohibited and Restricted Products, Intellectual Property Rights (IPR), Consumer Protection, Content Compliance, and Data Protection, along with a detailed analysis of the corresponding mitigation measures.
 
+2026.12
+
 2025.12
 
 2024.12
