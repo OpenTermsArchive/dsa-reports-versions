@@ -1,4 +1,4 @@
-Updated: 31 August 2026
+Updated: 30 November 2026
 
 Three decades ago, Amazon set out to be Earth’s most customer-centric company, where people can discover and purchase the widest possible selection of safe and authentic goods. As part of that mission, we obsess over earning and maintaining customer trust by ensuring that we provide a trustworthy shopping experience. We believe that customer trust is difficult to earn and easy to lose. We invest heavily in people and technology to prevent listings and content that are illegal or violate our terms and conditions from entering our store.
 
@@ -46,7 +46,9 @@ Amazon EU Store DSA Assurance Reports - KPMG
 
 The DSA Assurance Reports set out the results of our annual independent audits of DSA requirements.
 
-Select Report Select Report 2025 2024
+Select Report Select Report 2026 2025 2024
+
+[Download](https://trustworthyshopping.aboutamazon.com/eu-dsa-audit-report-amazon-2026)
 
 [Download](https://trustworthyshopping.aboutamazon.com/eu-dsa-audit-report-amazon-2025)
 
@@ -56,7 +58,9 @@ Amazon EU Store DSA Audit Implementation Reports
 
 The DSA Audit Implementation Reports outline Amazon’s approach to the recommendations detailed in the DSA Assurance Reports.
 
-Select Report Select Report 2025 2024
+Select Report Select Report 2026 2025 2024
+
+[Download](https://trustworthyshopping.aboutamazon.com/eu-dsa-audit-implementation-report-amazon-2026)
 
 [Download](https://trustworthyshopping.aboutamazon.com/eu-dsa-audit-implementation-report-amazon-2025)
 
@@ -66,7 +70,9 @@ Amazon EU Store DSA Systemic Risk Assessment Reports
 
 These reports outline Amazon’s assessment of the risks potentially stemming from the design or functioning of the Amazon EU store, in accordance with the requirements set out in the DSA.
 
-Select Report Select Report 2025 2024 2023
+Select Report Select Report 2026 2025 2024 2023
+
+[Download](https://trustworthyshopping.aboutamazon.com/eu-dsa-risk-assessment-report-amazon-2026)
 
 [Download](https://trustworthyshopping.aboutamazon.com/eu-dsa-risk-assessment-report-amazon-2025)
 
