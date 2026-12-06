@@ -23,6 +23,12 @@ We’re proud of our strong track record of being transparent about the steps we
 
 Building on our proactive approach to transparency and as part of our obligations under the DSA, we will publish a transparency report every six months to provide granular data for EU countries about our content moderation activities. These reports, along with our risk assessment results report, audit and audit implementation reports under the Digital Services Act, are available below.
 
+##### [TikTok DSA Risk Assessment Report (2026)](https://sf16-va.tiktokcdn.com/obj/eden-va2/zayvwlY_fjulyhwzuhy[/ljhwZthlaukjlkulzlp/DSA/DSA%20Risk%20Assessment%20Report-TikTok%20Technology%20Limited-2026.pdf)
+
+##### [TikTok DSA Audit Implementation Report (2026)](https://sf16-va.tiktokcdn.com/obj/eden-va2/zayvwlY_fjulyhwzuhy[/ljhwZthlaukjlkulzlp/DSA/DSA%20Audit%20Implementation%20Report%20-%20TikTok%20Technology%20Limited-2026.pdf)
+
+##### [TikTok DSA Audit Assurance Report (2026)](https://sf16-va.tiktokcdn.com/obj/eden-va2/zayvwlY_fjulyhwzuhy[/ljhwZthlaukjlkulzlp/DSA/DSA%20Assurance%20Report%20-%20TikTok%20Technology%20Limited-2026.pdf)
+
 ##### [TikTok DSA Transparency Report (January - June 2026)](https://sf16-va.tiktokcdn.com/obj/eden-va2/zayvwlY_fjulyhwzuhy[/ljhwZthlaukjlkulzlp/DSA_H1_2026/TikTok%20DSA%20Transparency%20Report%20Jan-June%202026_.zip)
 
 ##### [TikTok DSA Transparency Report (July - December 2025)](https://sf16-va.tiktokcdn.com/obj/eden-va2/zayvwlY_fjulyhwzuhy[/ljhwZthlaukjlkulzlp/DSA_H2_2025/DSA_Corrected_Data_8_28_2026/DSA_Transparency_Report_TikTok_July_December_2025%20_%20updated.zip)
