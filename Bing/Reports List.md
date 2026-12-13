@@ -79,6 +79,14 @@ The DSA is a regulation of the European Parliament and of the Council of the EU 
 *   [September 2025 Microsoft Bing Audit Implementation Report - EU Digital Services Act](https://digital-safety.contentvalidation.com/digital-safety-docs/bing-dsa-audit-implementation/2025/09/en/September-2025-Microsoft-Bing-Audit-Implementation-Report-EU-Digital-Services-Act.pdf)
 *   [September 2024 Microsoft Bing Audit Implementation Report - EU Digital Services Act](https://digital-safety.contentvalidation.com/digital-safety-docs/bing-dsa-audit-implementation/2024/09/en/Microsoft%20Bing%20DSA%20Audit%20Implementation%20Report%20-%20September%202024.pdf)
 
+Bing's UK Online Safety Act Risk Assessment Summary
+---------------------------------------------------
+
+Bing publishes summaries of the findings of its most recent illegal content and children's risk assessments, pursuant to the requirements of the UK Online Safety Act (OSA)
+
+*   [November 2026 Microsoft Bing Illegal Content Risk Assessment Summary - UK Online Safety Act](https://digital-safety.contentvalidation.com/digital-safety-docs/bing-uk-osa-risk-assessment/2026/11/en/Bing-Illegal-Content-RA-Summary-FINAL.pdf)
+*   [November 2026 Microsoft Bing Children's Risk Assessment Summary - UK Online Safety Act](https://digital-safety.contentvalidation.com/digital-safety-docs/bing-uk-osa-risk-assessment/2026/11/en/Bing-Children's-RA-Summary-FINAL.pdf)
+
 EU Digital Services Act (DSA) Code of Conduct on Countering Illegal Hate Speech Online +
 ----------------------------------------------------------------------------------------
 
@@ -98,6 +106,7 @@ India Monthly Report under the Information Technology (Intermediary Guidelines a
 
 Microsoft publishes monthly transparency reports on complaints received from users in India and the actions taken thereon, as well the number of content actioned in pursuance to proactive monitoring across Microsoft’s services that are classified as “Significant Social Media Intermediaries” (“SSMIs”).
 
+*   [October 2026 - India Intermediary Guidelines Report](https://digital-safety.contentvalidation.com/digital-safety-docs/india-intermediary-guidelines/2026/10/en/CY2026_Oct_India_Intermediary_Guidelines_Monthly_SSMI_Report.pdf)
 *   [September 2026 - India Intermediary Guidelines Report](https://digital-safety.contentvalidation.com/digital-safety-docs/india-intermediary-guidelines/2026/09/en/CY2026-Sept-India-Intermediary-Guidelines-Monthly-SSMI-Report.pdf)
 *   [August 2026 - India Intermediary Guidelines Report](https://digital-safety.contentvalidation.com/digital-safety-docs/india-intermediary-guidelines/2026/08/en/CY2026-August-India-Intermediary-Guidelines-Monthly-SSMI-Report.pdf)
 *   [July 2026 - India Intermediary Guidelines Report](https://digital-safety.contentvalidation.com/digital-safety-docs/india-intermediary-guidelines/2026/07/en/CY2026-July-India-Intermediary-Guidelines-Monthly-SSMI-Report.pdf)
