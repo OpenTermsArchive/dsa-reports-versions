@@ -16,6 +16,17 @@ Investor Relations
 
       ![Female customer lying on a sofa, smiling at her phone](data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20460%20490'%2F%3E "Customer enjoying Zalando")
 
+Country-by-Country Report
+-------------------------
+
+Zalando SE, registered in Germany as the ultimate parent company of the Zalando Group, has published its Country-by-Country Report (CbCR) according to sections 342 through 342p German Commercial Code (HGB) for the financial year from 1 January to 31 December 2025 in the German Company Register (Unternehmensregister). The German language CbCR is available free of charge on their website [https://www.unternehmensregister.de/en](https://www.unternehmensregister.de/en) and can be found there by searching for the company name “Zalando SE”. Accordingly, the obligation to publish the report on our website does not apply.
+
+Independently of the statutory report in the German company register, a summary of the CbCR can be found here.  
+
+Zalando SE 2025 Country-by-Country Report (CbCR) (pdf, 210.08 KB)[Download](https://corporate.zalando.com/public/media-download/Zalando%20SE%202025%20Country-by-Country%20Report%20%28CbCR%29.pdf?VersionId=dG3qGKcaS86zLn69GffVTnTr8LQm.n63)
+
+* * *
+
 Digital Services Act
 --------------------
 
@@ -26,8 +37,6 @@ In April 2023, Zalando was designated as a Very Large Online Platform (VLOP) und
 We collaborate with well-established brand partners to ensure our customers enjoy a convenient and safe shopping experience at all times. [Read more about our position on the DSA here.](https://corporate.zalando.com/en/company/zalando-and-digital-services-act "Zalando and the Digital Services Act")
 
 In this section you can find the relevant reporting obligations of Zalando as per Articles 15, 24, 37, 42 of the Digital Services Act (Regulation (EU) 2022/2065).
-
-* * *
 
 ### DSA Transparency Report
 
@@ -86,6 +95,8 @@ DSA Risk Report 2025 (pdf, 659.7 KB)[Download](https://corporate.zalando.com/pub
 DSA Risk Report 2024 (pdf, 315.84 KB)[Download](https://corporate.zalando.com/public/media-download/Zalando-SE_DSA_Risk-Report_2024.pdf?VersionId=rWUMlyW93GhwO3yc8XKeaTnikFWtVn.H)
 
 DSA Risk Report 2023 (pdf, 144.02 KB)[Download](https://corporate.zalando.com/public/media-download/Zalando-SE_DSA_Risk-Report_2023.pdf?VersionId=J.sCxeuVZ5gKZoDeKAO2RL5ui7vICeKw)
+
+* * *
 
 ### Zalando SE Data Catalogue for Vetted Researchers
 
