@@ -46,4 +46,4 @@ An illustrated summary of the 2023–2024 SRAM methodology and key findings is i
 
 ![](https://foundation.wikimedia.org/wiki/Special:CentralAutoLogin/start?useformat=desktop&type=1x1&usesul3=1)
 
-Retrieved from "[https://foundation.wikimedia.org/w/index.php?title=Legal:Wikimedia\_Foundation\_European\_Union\_Compliance/Digital\_Services\_Act\_Publication\_Archive&oldid=601305](https://foundation.wikimedia.org/w/index.php?title=Legal:Wikimedia_Foundation_European_Union_Compliance/Digital_Services_Act_Publication_Archive&oldid=601305)"
+Retrieved from "[https://foundation.wikimedia.org/w/index.php?title=Legal:Wikimedia\_Foundation\_European\_Union\_Compliance/Digital\_Services\_Act\_Publication\_Archive&oldid=602487](https://foundation.wikimedia.org/w/index.php?title=Legal:Wikimedia_Foundation_European_Union_Compliance/Digital_Services_Act_Publication_Archive&oldid=602487)"
