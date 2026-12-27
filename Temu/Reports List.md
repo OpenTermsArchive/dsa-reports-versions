@@ -17,7 +17,7 @@ The Independent Audit Report is published pursuant to Article 42(4)(c) of Regula
 
 Reporting Period:
 
-3 Oct 2024 - 30 Jun 2025
+1 Jul 2025 - 30 Jun 2026
 
 Download PDF report
 
@@ -27,7 +27,7 @@ The Audit Implementation Report is published pursuant to Article 42(4)(d) of Reg
 
 Reporting Period:
 
-3 Oct 2024 - 30 Jun 2025
+1 Jul 2025 - 30 Jun 2026
 
 Download PDF report
 
@@ -37,7 +37,13 @@ This Risk Assessment and Mitigation Report is published pursuant to Article 42(4
 
 Reporting Period:
 
-1 Jul 2024 - 30 Jun 2025
+1 Jul 2025 - 30 Jun 2026
+
+Download PDF report
+
+Ad Hoc Risk Assessments:
+
+EU Ads Programme (2025)
 
 Download PDF report
 
