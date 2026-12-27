@@ -16,17 +16,6 @@ Investor Relations
 
       ![Female customer lying on a sofa, smiling at her phone](data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20460%20490'%2F%3E "Customer enjoying Zalando")
 
-Country-by-Country Report
--------------------------
-
-Zalando SE, registered in Germany as the ultimate parent company of the Zalando Group, has published its Country-by-Country Report (CbCR) according to sections 342 through 342p German Commercial Code (HGB) for the financial year from 1 January to 31 December 2025 in the German Company Register (Unternehmensregister). The German language CbCR is available free of charge on their website [https://www.unternehmensregister.de/en](https://www.unternehmensregister.de/en) and can be found there by searching for the company name “Zalando SE”. Accordingly, the obligation to publish the report on our website does not apply.
-
-Independently of the statutory report in the German company register, a summary of the CbCR can be found here.  
-
-Zalando SE 2025 Country-by-Country Report (CbCR) (pdf, 210.08 KB)[Download](https://corporate.zalando.com/public/media-download/Zalando%20SE%202025%20Country-by-Country%20Report%20%28CbCR%29.pdf?VersionId=dG3qGKcaS86zLn69GffVTnTr8LQm.n63)
-
-* * *
-
 Digital Services Act
 --------------------
 
@@ -122,3 +111,14 @@ In compliance with the Gender Pay Gap Information Act 2021, as amended, Zalando 
 Zalando Ireland Ltd Gender Pay Gap Report 2026 (pdf, 223.29 KB)[Download](https://corporate.zalando.com/public/media-download/Zalando_Ireland_Ltd_GPG_2026.pdf?VersionId=6Kfzn_45cFN50nxWEtBsBAlO.aXOw9Vf)
 
 Zalando Ireland Ltd Gender Pay Gap Report 2025 (pdf, 115.32 KB)[Download](https://corporate.zalando.com/public/media-download/2025%20_%20Gender%20Pay%20Gap%20Report%20_%20Zalando%20Ireland%20Ltd.pdf?VersionId=DQi0fNEKbO1crURRAn2OdSlF5qggYyDa)
+
+* * *
+
+Country-by-Country Report
+-------------------------
+
+Zalando SE, registered in Germany as the ultimate parent company of the Zalando Group, has published its Country-by-Country Report (CbCR) according to sections 342 through 342p German Commercial Code (HGB) for the financial year from 1 January to 31 December 2025 in the German Company Register (Unternehmensregister). The German language CbCR is available free of charge on their website [https://www.unternehmensregister.de/en](https://www.unternehmensregister.de/en) and can be found there by searching for the company name “Zalando SE”. Accordingly, the obligation to publish the report on our website does not apply.
+
+Independently of the statutory report in the German company register, a summary of the CbCR can be found here.  
+
+Zalando SE 2025 Country-by-Country Report (CbCR) (pdf, 210.08 KB)[Download](https://corporate.zalando.com/public/media-download/Zalando%20SE%202025%20Country-by-Country%20Report%20%28CbCR%29.pdf?VersionId=dG3qGKcaS86zLn69GffVTnTr8LQm.n63)
